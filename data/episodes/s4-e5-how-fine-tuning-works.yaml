@@ -1,0 +1,18 @@
+code: "S4 E5"
+season: S4
+number: 5
+slug: how-fine-tuning-works
+title: "How fine-tuning works"
+format: explainer
+status: published
+publish_date: 2026-11-30
+summary: "A small open model, tuned with LoRA on 1,600 labelled messages in 28 minutes on a free GPU, went from 24 to 592 of 600 messages fully right."
+decision_rule: "Tune when the behaviour can be shown in labelled examples, and measure the model before and after on messages it never trained on."
+linkedin_url: null
+deck_pdf: bk-s4-e5-how-fine-tuning-works-v1.pdf
+cover_image: cover.png
+og_image: og.png
+lab_path: null
+article_url: null
+playbook_slides: []
+slide_sections: [cover, recap, refresher, model, worked, model, model, model, model, model, model, model, model, model, model, model, thetest, thetest, security, thetest, model, worked, finding, finding, honestnotes, cost, eng, leaders, lessons, terms, rule, map]
