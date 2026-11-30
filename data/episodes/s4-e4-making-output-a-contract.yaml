@@ -4,14 +4,15 @@ number: 4
 slug: making-output-a-contract
 title: "Making output a contract"
 format: explainer
-status: planned
-publish_date: null
-summary: null
-decision_rule: null
+status: published
+publish_date: 2026-11-30
+summary: "Free text, JSON mode and a schema each returned 600 valid replies of 600; forcing the format changed no answers, and the schema adds about 14% per message."
+decision_rule: "When code reads the output, enforce the format with a schema, and still validate every reply."
 linkedin_url: null
-deck_pdf: null
-cover_image: null
-og_image: null
+deck_pdf: bk-s4-e4-making-output-a-contract-v1.pdf
+cover_image: cover.png
+og_image: og.png
 lab_path: null
 article_url: null
 playbook_slides: []
+slide_sections: [cover, why, recap, model, contract, thetest, worked, finding, finding, finding, breaks, cost, lesson, honestnotes, leaders, scoreboard, rule, map]

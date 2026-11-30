@@ -123,6 +123,8 @@ sections:
   test3: Test 3
   test4: Test 4
   summary: Summary
+  tests23: "Tests 2 and 3"
+  contract: The contract
 
 concepts:
   - id: tokens
@@ -130,22 +132,22 @@ concepts:
     links: [s1-e1, s1-e2, s1-e3, s1-e6]
   - id: next-token
     label: Next-token prediction
-    links: [s1-e1, s1-e5, s1-e8]
+    links: [s1-e1, s1-e5, s1-e8, s4-e5]
   - id: statelessness
     label: Statelessness
     links: [s1-e1, s1-e6]
   - id: probability
     label: Probability
-    links: [s1-e1, s1-e8, s1-e9]
+    links: [s1-e1, s1-e8, s1-e9, s4-e5]
   - id: cost
     label: Token cost
-    links: [s1-e2, s1-e10, s1-e11, s4-e2, S6, S13]
+    links: [s1-e2, s1-e10, s1-e11, s4-e2, s4-e3, s4-e4, S6, S13]
   - id: tokeniser
     label: Tokeniser
     links: [s1-e2]
   - id: vectors
     label: Vectors
-    links: [s1-e3, s1-e4, s2-e4, s2-e12]
+    links: [s1-e3, s1-e4, s2-e4, s2-e12, s4-e3]
   - id: similarity
     label: Cosine similarity
     links: [s1-e3, S2, s2-e1, s2-e5]
@@ -160,13 +162,13 @@ concepts:
     links: [s1-e9, S2, S7, s2-e1, s2-e10]
   - id: evaluation
     label: Evaluation
-    links: [s1-e9, S8, S10, s2-e3, s2-e14, s3-e3, s4-e2]
+    links: [s1-e9, S8, S10, s2-e3, s2-e14, s3-e3, s4-e2, s4-e5]
   - id: reasoning
     label: Reasoning
     links: [s1-e2, s1-e10, s1-e11]
   - id: measurement
     label: Measuring, not quoting
-    links: [s1-e7, s1-e8, s1-e9, s1-e10, s1-e11, s1-e12, S8, s2-e0, s2-e2, s2-e3, s3-e3, s3-e7, s3-e9, s4-e1, s4-e2]
+    links: [s1-e7, s1-e8, s1-e9, s1-e10, s1-e11, s1-e12, S8, s2-e0, s2-e2, s2-e3, s3-e3, s3-e7, s3-e9, s4-e1, s4-e2, s4-e3, s4-e4, s4-e5]
   - id: latency
     label: Latency
     links: [s1-e5, s1-e6, s1-e10, s1-e11, S13]
@@ -178,7 +180,7 @@ concepts:
     links: [s3-e0, s3-e1, s3-e6, s3-e10, s3-e11, s3-e12, S6]
   - id: adapting
     label: Adapting models
-    links: [s4-e0, s4-e1, s4-e2, s4-e5, s4-e8, s4-e12, s2-e15]
+    links: [s4-e0, s4-e1, s4-e2, s4-e5, s4-e6, s4-e8, s4-e12, s2-e15]
   - id: prompting
     label: Prompting
     links: [s2-e9, s4-e1, s4-e2, s4-e3, s4-e4]
