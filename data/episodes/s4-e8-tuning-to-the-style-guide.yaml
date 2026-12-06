@@ -1,0 +1,18 @@
+code: "S4 E8"
+season: S4
+number: 8
+slug: tuning-to-the-style-guide
+title: "Tuning to the style guide"
+format: explainer
+status: published
+publish_date: 2026-12-06
+summary: "Replies following all eight code-checked style rules rose from 0 to 215 with the guide, 262 with examples and 293 of 300 tuned, though tuning also copied unwanted habits."
+decision_rule: "Tune for a house style only on replies you would be happy to see copied, habits and all."
+linkedin_url: null
+deck_pdf: bk-s4-e8-tuning-to-the-style-guide-v1.pdf
+cover_image: cover.png
+og_image: og.png
+lab_path: null
+article_url: null
+playbook_slides: []
+slide_sections: [cover, why, refresher, refresher, model, thetest, before, worked, worked, finding, finding, finding, finding, cost, scoreboard, eng, leaders, rule, map]
