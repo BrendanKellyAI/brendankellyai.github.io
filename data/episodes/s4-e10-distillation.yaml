@@ -1,9 +1,9 @@
-code: "S4 E8"
+code: "S4 E10"
 season: S4
-number: 8
-slug: can-fine-tuning-teach-facts
-title: "Field note: can fine-tuning teach facts?"
-format: field_note
+number: 10
+slug: distillation
+title: "Distillation: a big model teaches a small one"
+format: explainer
 status: planned
 publish_date: null
 summary: null

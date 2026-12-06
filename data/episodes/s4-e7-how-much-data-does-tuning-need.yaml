@@ -1,0 +1,18 @@
+code: "S4 E7"
+season: S4
+number: 7
+slug: how-much-data-does-tuning-need
+title: "How much data does tuning need?"
+format: explainer
+status: published
+publish_date: 2026-12-06
+summary: "The same tuning on 50, 200, 800 and 1,600 labelled messages scored 60, 450, 589 and 592 of 600: the curve flattened at 800, half the labelling."
+decision_rule: "Label in stages, score each stage on the same test, and stop when the curve flattens."
+linkedin_url: null
+deck_pdf: bk-s4-e7-how-much-data-does-tuning-need-v1.pdf
+cover_image: cover.png
+og_image: og.png
+lab_path: null
+article_url: null
+playbook_slides: []
+slide_sections: [cover, why, refresher, refresher, model, thetest, before, worked, finding, finding, finding, finding, cost, scoreboard, honestnotes, eng, leaders, rule, map]
