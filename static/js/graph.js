@@ -25,6 +25,13 @@
     .filter(function (pair) { return byId[pair[0]] && byId[pair[1]]; })
     .map(function (pair) { return { a: byId[pair[0]], b: byId[pair[1]] }; });
   links.forEach(function (l) { l.a.near.push(l.b); l.b.near.push(l.a); });
+  // Springs on a heavily linked node add up. Past a few links the summed pull overshoots each
+  // step and the layout diverges to infinity, so a node's share of each spring shrinks with its
+  // degree (as d3-force does). Nodes with SPRING_FULL_DEGREE links or fewer are unaffected.
+  var SPRING_FULL_DEGREE = 6;
+  function springShare(n) { return Math.min(1, SPRING_FULL_DEGREE / n.near.length); }
+  // A backstop: no node moves further than this in one step, however the forces add up.
+  var MAX_STEP = 40;
 
   // Deterministic start: seasons on a spiral, everything else beside its first neighbour.
   var seasons = nodes.filter(function (n) { return n.kind === "season"; });
@@ -69,14 +76,17 @@
       dx = l.b.x - l.a.x; dy = l.b.y - l.a.y;
       d = Math.sqrt(dx * dx + dy * dy) || 1;
       f = ((d - restLength(l)) / d) * 0.3 * alpha;
-      l.a.vx += dx * f; l.a.vy += dy * f;
-      l.b.vx -= dx * f; l.b.vy -= dy * f;
+      var fa = f * springShare(l.a), fb = f * springShare(l.b);
+      l.a.vx += dx * fa; l.a.vy += dy * fa;
+      l.b.vx -= dx * fb; l.b.vy -= dy * fb;
     });
     nodes.forEach(function (n) {
       n.vx -= n.x * 0.01 * alpha;
       n.vy -= n.y * 0.013 * alpha;
       if (n.fixed) { n.vx = 0; n.vy = 0; return; }
       n.vx *= 0.6; n.vy *= 0.6;
+      var speed = Math.sqrt(n.vx * n.vx + n.vy * n.vy);
+      if (speed > MAX_STEP) { n.vx *= MAX_STEP / speed; n.vy *= MAX_STEP / speed; }
       n.x += n.vx; n.y += n.vy;
     });
   }
