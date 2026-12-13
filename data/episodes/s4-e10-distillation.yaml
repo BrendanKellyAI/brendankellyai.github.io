@@ -4,14 +4,15 @@ number: 10
 slug: distillation
 title: "Distillation: a big model teaches a small one"
 format: explainer
-status: planned
-publish_date: null
-summary: null
-decision_rule: null
+status: published
+publish_date: 2026-12-13
+summary: "A small model tuned on a big model's labels got 589 of 600 against its teacher's 587 and 592 from true labels, reading an eighth of the input."
+decision_rule: "If a big model does the task well and its terms allow it, let it label the training data, check a sample by hand, and tune the small model on the rest."
 linkedin_url: null
-deck_pdf: null
-cover_image: null
-og_image: null
+deck_pdf: bk-s4-e10-distillation-v1.pdf
+cover_image: cover.png
+og_image: og.png
 lab_path: null
 article_url: null
 playbook_slides: []
+slide_sections: [cover, why, model, governance, thetest, before, worked, finding, finding, cost, scoreboard, leaders, eng, rule, map]

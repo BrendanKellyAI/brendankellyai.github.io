@@ -125,6 +125,7 @@ sections:
   summary: Summary
   tests23: "Tests 2 and 3"
   contract: The contract
+  governance: Governance
 
 concepts:
   - id: tokens
@@ -141,7 +142,7 @@ concepts:
     links: [s1-e1, s1-e8, s1-e9, s4-e5]
   - id: cost
     label: Token cost
-    links: [s1-e2, s1-e10, s1-e11, s4-e2, s4-e3, s4-e4, s4-e6, s4-e8, S6, S13]
+    links: [s1-e2, s1-e10, s1-e11, s4-e2, s4-e3, s4-e4, s4-e6, s4-e8, s4-e10, S6, S13]
   - id: tokeniser
     label: Tokeniser
     links: [s1-e2]
@@ -162,13 +163,13 @@ concepts:
     links: [s1-e9, S2, S7, s2-e1, s2-e10]
   - id: evaluation
     label: Evaluation
-    links: [s1-e9, S8, S10, s2-e3, s2-e14, s3-e3, s4-e2, s4-e5, s4-e6, s4-e7, s4-e8]
+    links: [s1-e9, S8, S10, s2-e3, s2-e14, s3-e3, s4-e2, s4-e5, s4-e6, s4-e7, s4-e8, s4-e9, s4-e10, s4-e11]
   - id: reasoning
     label: Reasoning
     links: [s1-e2, s1-e10, s1-e11]
   - id: measurement
     label: Measuring, not quoting
-    links: [s1-e7, s1-e8, s1-e9, s1-e10, s1-e11, s1-e12, S8, s2-e0, s2-e2, s2-e3, s3-e3, s3-e7, s3-e9, s4-e1, s4-e2, s4-e3, s4-e4, s4-e5, s4-e6, s4-e7, s4-e8]
+    links: [s1-e7, s1-e8, s1-e9, s1-e10, s1-e11, s1-e12, S8, s2-e0, s2-e2, s2-e3, s3-e3, s3-e7, s3-e9, s4-e1, s4-e2, s4-e3, s4-e4, s4-e5, s4-e6, s4-e7, s4-e8, s4-e9, s4-e10, s4-e11]
   - id: latency
     label: Latency
     links: [s1-e5, s1-e6, s1-e10, s1-e11, S13]
@@ -180,7 +181,7 @@ concepts:
     links: [s3-e0, s3-e1, s3-e6, s3-e10, s3-e11, s3-e12, S6]
   - id: adapting
     label: Adapting models
-    links: [s4-e0, s4-e1, s4-e2, s4-e5, s4-e6, s4-e7, s4-e8, s4-e9, s4-e13, s2-e15]
+    links: [s4-e0, s4-e1, s4-e2, s4-e5, s4-e6, s4-e7, s4-e8, s4-e9, s4-e10, s4-e11, s4-e13, s2-e15]
   - id: prompting
     label: Prompting
     links: [s2-e9, s4-e1, s4-e2, s4-e3, s4-e4, s4-e8]
@@ -189,7 +190,7 @@ concepts:
     links: [S5, S10, S11, S14]
   - id: governance
     label: Governance
-    links: [S11, S15, S12]
+    links: [S11, S15, S12, s4-e10]
 
 links:
   - [s1-e1, s1-e8]
