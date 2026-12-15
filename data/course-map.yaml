@@ -175,7 +175,7 @@ concepts:
     links: [s1-e5, s1-e6, s1-e10, s1-e11, s4-e12, S13]
   - id: retrieval
     label: Retrieval
-    links: [s1-e3, s2-e0, s2-e1, s2-e2, s2-e5, s2-e7, s2-e8, s2-e15, s4-e1, s4-e9, s4-e13]
+    links: [s1-e3, s2-e0, s2-e1, s2-e2, s2-e5, s2-e7, s2-e8, s2-e15, s4-e1, s4-e9, s4-e13, s5-e5]
   - id: strategy
     label: Strategy
     links: [s3-e0, s3-e1, s3-e6, s3-e10, s3-e11, s3-e12, S6]
@@ -187,10 +187,10 @@ concepts:
     links: [s2-e9, s4-e1, s4-e2, s4-e3, s4-e4, s4-e8]
   - id: agents
     label: Agents
-    links: [S5, S10, S11, S14]
+    links: [s5-e0, s5-e1, s5-e2, s5-e4, s5-e9, s5-e13, s5-e14, s5-e15, S5, S10, S11, S14]
   - id: governance
     label: Governance
-    links: [S11, S15, S12, s4-e10]
+    links: [S11, S15, S12, s4-e10, s5-e9, s5-e11]
 
 links:
   - [s1-e1, s1-e8]

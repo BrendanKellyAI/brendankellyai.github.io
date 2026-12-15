@@ -1,0 +1,18 @@
+code: "S5 E0"
+season: S5
+number: 0
+slug: season-intro
+title: "Season 5: AI agents"
+format: season_intro
+status: published
+publish_date: 2026-12-15
+summary: "Season introduction: from a model that answers to a system that acts, built on one warranty case, and the code that keeps an agent in bounds."
+decision_rule: "The model only asks; your code decides whether to act. Use an agent only where the next step depends on what the model finds, and enforce every rule it must not break in code."
+linkedin_url: null
+deck_pdf: bk-s5-e0-season-intro-v1.pdf
+cover_image: cover.png
+og_image: og.png
+lab_path: null
+article_url: null
+playbook_slides: []
+slide_sections: [cover, recap, thisseason, model, model, thecase, thecase, thecase, thecase, security, thetest, thetest, thisseason, thisseason, readwhen, readwhen, thisseason, whatnext, leaders, map]

@@ -98,7 +98,8 @@ def test_load_site_data_groups_episodes_by_season():
     assert [ep.number for ep in data.episodes_for("S2")] == list(range(17))
     assert [ep.number for ep in data.episodes_for("S3")] == list(range(13))
     assert [ep.number for ep in data.episodes_for("S4")] == list(range(15))
-    assert data.episodes_for("S5") == []
+    assert [ep.number for ep in data.episodes_for("S5")] == list(range(17))
+    assert data.episodes_for("S6") == []
     published = data.published_episodes
     assert all(ep.status.value == "published" for ep in published)
     if published:
