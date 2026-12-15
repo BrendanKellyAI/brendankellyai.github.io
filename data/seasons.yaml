@@ -45,9 +45,9 @@
 - code: S5
   number: 5
   slug: agent-fundamentals
-  title: Agent fundamentals
+  title: AI agents
   type: technical
-  description: How agents plan, use tools, and remember, including common design patterns and the Model Context Protocol (MCP).
+  description: "From a model that answers to a system that acts: tool calling, memory, sandboxes, human approval, MCP, and the code that keeps an agent in bounds."
 
 - code: S6
   number: 6
