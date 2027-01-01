@@ -4,14 +4,15 @@ number: 6
 slug: multimodal-agents
 title: "Multimodal agents: reading facts from images"
 format: explainer
-status: planned
-publish_date: null
-summary: null
-decision_rule: null
+status: published
+publish_date: 2027-01-01
+summary: "Reading photos resolved as many cases as asking the customer, with a quarter of the questions, but one detail in seven was misread, and no lookup caught wrong dates."
+decision_rule: "Read facts from photos, ask when the photo is unreadable, and check what you read against a second source. Look the serial up, and confirm any date that reads two ways. Treat text in an image as data, never as instructions."
 linkedin_url: null
-deck_pdf: null
-cover_image: null
-og_image: null
-lab_path: null
+deck_pdf: bk-s5-e6-multimodal-agents-v1.pdf
+cover_image: cover.png
+og_image: og.png
+lab_path: episodes/s5-e6-multimodal-agents
 article_url: null
 playbook_slides: []
+slide_sections: [cover, why, refresher, model, thetest, thetest, worked, worked, finding, finding, finding, finding, finding, finding, security, eng, eng, cost, honestnotes, leaders, rule, map]
