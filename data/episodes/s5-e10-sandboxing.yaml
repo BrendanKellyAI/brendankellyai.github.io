@@ -4,14 +4,15 @@ number: 10
 slug: sandboxing
 title: "Sandboxing: running agent-written code safely"
 format: explainer
-status: planned
-publish_date: null
-summary: null
-decision_rule: null
+status: published
+publish_date: 2027-01-01
+summary: "Writing code to read a log found 10 of 21 warranty exclusions, against 1 by reading it, and none of our 14 hostile scripts escaped the sandbox."
+decision_rule: "Run agent-written code only where it can reach nothing you would miss: no network, one input, no secrets, hard limits, thrown away after. Check its answer as well as its safety."
 linkedin_url: null
-deck_pdf: null
-cover_image: null
-og_image: null
-lab_path: null
+deck_pdf: bk-s5-e10-sandboxing-v1.pdf
+cover_image: cover.png
+og_image: og.png
+lab_path: episodes/s5-e10-sandboxing
 article_url: null
 playbook_slides: []
+slide_sections: [cover, why, model, thetest, eng, worked, finding, finding, therisk, refresher, eng, eng, architecture, finding, eng, breaks, worked, eng, exploratory, decision, cost, honestnotes, leaders, rule, map]

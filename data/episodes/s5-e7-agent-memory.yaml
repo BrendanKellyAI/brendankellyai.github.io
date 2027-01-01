@@ -4,14 +4,15 @@ number: 7
 slug: agent-memory
 title: "Agent memory: working, semantic, episodic and procedural"
 format: explainer
-status: planned
-publish_date: null
-summary: null
-decision_rule: null
+status: published
+publish_date: 2027-01-01
+summary: "Short notes got a returning customer's stated preference used in 29 of 30 cases, against 1 with full transcripts and 0 with no memory, for 1.23 times the cost."
+decision_rule: "Store what changes later decisions as a short note, retrieve it by need, and keep no personal data the task does not use. Keep the record of what happened in the system of record, not in the agent's memory."
 linkedin_url: null
-deck_pdf: null
-cover_image: null
-og_image: null
-lab_path: null
+deck_pdf: bk-s5-e7-agent-memory-v1.pdf
+cover_image: cover.png
+og_image: og.png
+lab_path: episodes/s5-e7-agent-memory
 article_url: null
 playbook_slides: []
+slide_sections: [cover, why, model, model, eng, thetest, thetest, eng, worked, worked, finding, finding, finding, finding, breaks, breaks, governance, cost, cost, finding, honestnotes, leaders, rule, map]

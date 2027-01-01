@@ -4,14 +4,15 @@ number: 8
 slug: context-management
 title: "Context management for long tasks: scratchpads and compaction"
 format: explainer
-status: planned
-publish_date: null
-summary: null
-decision_rule: null
+status: published
+publish_date: 2027-01-01
+summary: "Keeping the full history got 100 of 140 appliances right; rewriting it as a scratchpad got 73, cost 1.55 times as much, and sometimes recorded steps that never happened."
+decision_rule: "Keep the whole history until it no longer fits or no longer caches. Before you compact, measure what compaction costs and what it loses, on your agent and your cases."
 linkedin_url: null
-deck_pdf: null
-cover_image: null
-og_image: null
-lab_path: null
+deck_pdf: bk-s5-e8-context-management-v1.pdf
+cover_image: cover.png
+og_image: og.png
+lab_path: episodes/s5-e8-context-management
 article_url: null
 playbook_slides: []
+slide_sections: [cover, why, refresher, model, model, thetest, eng, finding, worked, finding, finding, breaks, finding, cost, eng, eng, recap, decision, honestnotes, leaders, rule, map]
